@@ -7,7 +7,7 @@
 <p align="center"><strong>单人离线 · 3 对 3 · 每局 90–120 秒 · 键鼠 / 手柄</strong></p>
 
 <p align="center">
-  <a href="https://github.com/zhisandesu/yihuan-color-fest/releases/download/v1.4.2/Yihuan-Color-Fest-1.4.2-Windows-x64.zip"><img src="images/download.png" width="500" alt="下载异环涂色祭 1.4.2，Windows 64 位，430 MiB"></a>
+  <a href="https://github.com/zhisandesu/yihuan-color-fest/releases/download/v1.4.2/Yihuan-Color-Fest-1.4.2-Windows-x64.zip"><img src="images/download.png" width="500" alt="下载异环涂色祭 1.4.2，Windows 64 位，427 MiB"></a>
 </p>
 
 <p align="center"><a href="https://github.com/zhisandesu/yihuan-color-fest/releases/download/v1.4.2/Yihuan-Color-Fest-1.4.2-Windows-x64.zip"><strong>直接下载 Windows 版</strong></a>　·　<a href="https://github.com/zhisandesu/yihuan-color-fest/releases/tag/v1.4.2">版本说明与校验</a>　·　<a href="https://github.com/zhisandesu/yihuan-color-fest/issues">反馈问题</a></p>
